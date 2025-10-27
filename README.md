@@ -1,2 +1,2 @@
-# feedback
-For discussions, issue tracking 
+# TangeGuard Feedback
+Only for discussions and issue tracking 
